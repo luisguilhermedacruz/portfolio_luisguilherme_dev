@@ -1,18 +1,70 @@
 {
   "navbar": {
-    "subtitle": "BACK-END DEVELOPER"
+    "subtitle": "DATA ANALYST"
   },
   "nav": {
     "home": "HOME",
     "about": "ABOUT",
     "projects": "PROJECTS",
     "skills": "SKILLS",
-    "contact": "CONTACT →"
+    "contact": "CONTACT ⇒"
   },
-  "home":{
-    "welcome": "Hello, ",
+  "home": {
+    "welcome": "Hello,",
     "welcome2": "welcome!",
-    "about": "My name is Luis Guilherme, and I'm a back-end developer.",
-    "description": "Luis Guilherme's profile image in black and white."   
+    "about_1": "My name is",
+    "about_2": "and I'm a",
+    "role": "data analyst.",
+    "description": "Black and white profile picture of Luis Guilherme."
+  },
+  "about": {
+    "ghost": "ABOUT ME",
+    "title": "ABOUT ME",
+    "p1": "Hi, I'm Luis Guilherme da Cruz Matos, I'm 31 and I live in São Paulo, Brazil. I hold a degree in Human Resources Management and I'm in the last semester of Systems Analysis and Development at FAM.",
+    "p2": "I work as a rideshare driver (Uber, 99 and InDriver), and that's where my passion for data began. I started logging every shift, earning and expense to find out how much I really made per hour. Those spreadsheets became a database, my questions became SQL queries and the answers became dashboards.",
+    "p3": "Today I study SQL, Power BI and Python using my own data, always with one goal: turning loose numbers into better decisions. I'm looking for my first opportunity as a Data/BI Analyst and, in the future, I want to move into Data Engineering.",
+    "p4": "Outside of tech, I love video games and traveling. Thanks for visiting my portfolio!",
+    "photo_alt": "Luis Guilherme smiling, in black and white."
+  },
+  "projects": {
+    "ghost": "PROJECTS",
+    "title": "PROJECTS",
+    "view": "VIEW PROJECT ⇒",
+    "soon": "COMING SOON",
+    "items": [
+      {
+        "name": "CASH DRIVER CONTROL",
+        "description": "Personal financial tracking system for my rideshare work. Data flows from a spreadsheet into a PostgreSQL database on Supabase, with 4 tables linked by foreign keys (shifts, breaks, earnings and expenses). The key metric is gross earnings per hour, benchmarked against a target of R$1 per minute.",
+        "tags": ["PostgreSQL", "Supabase", "Python", "Google Sheets"]
+      },
+      {
+        "name": "SQL RIDE ANALYSIS",
+        "description": "Exploratory analysis of my ride records since 2024, done entirely in SQL. It answers questions like: which platform pays best per hour, which days earn the most and how much expenses weigh on the result. Uses JOIN, CTE, GROUP BY, COALESCE and duration math with EXTRACT.",
+        "tags": ["SQL", "PostgreSQL", "pgAdmin"]
+      },
+      {
+        "name": "POWER BI DASHBOARD",
+        "description": "Interactive dashboard with the Cash Driver Control KPIs: earnings per hour, earnings by platform, monthly trend and expenses. In progress, alongside my studies for the PL-300 certification.",
+        "tags": ["Power BI", "DAX", "Data modeling"]
+      }
+    ]
+  },
+  "skills": {
+    "ghost": "SKILLS",
+    "title": "SKILLS",
+    "data_title": "Data",
+    "other_title": "I also work with",
+    "learning": "learning"
+  },
+  "contact": {
+    "ghost": "CONTACT",
+    "title": "CONTACT",
+    "text": "Like my work? I'm open to opportunities as a Data/BI Analyst. Let's talk!",
+    "email": "E-MAIL",
+    "linkedin": "LINKEDIN",
+    "github": "GITHUB"
+  },
+  "footer": {
+    "text": "Made by Luis Guilherme"
   }
 }

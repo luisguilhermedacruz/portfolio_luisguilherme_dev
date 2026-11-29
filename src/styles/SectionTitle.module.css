@@ -1,0 +1,46 @@
+/*
+  O truque do texto fantasma:
+  - .wrapper é "position: relative" => vira a referência.
+  - .ghost é "position: absolute" => fica solto, por trás do título.
+  - Cor quase igual ao fundo => parece uma marca d'água.
+*/
+.wrapper {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.ghost {
+  position: absolute;
+  left: -0.15em;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font_primary);
+  font-weight: 700;
+  font-size: clamp(3rem, 9vw, 6rem);
+  letter-spacing: 0.25em;
+  color: #efeeea;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.title {
+  position: relative; /* fica por cima do fantasma */
+  z-index: 1;
+  font-family: var(--font_primary);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 3.5vw, 2.4rem);
+  color: var(--black);
+}
+
+@media (max-width: 767px) {
+  .wrapper {
+    text-align: center;
+  }
+  .ghost {
+    left: 50%;
+    transform: translate(-50%, -50%);
+    letter-spacing: 0.1em; /* letras menos espaçadas no celular */
+  }
+}

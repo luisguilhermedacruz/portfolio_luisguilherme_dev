@@ -1,0 +1,147 @@
+.projects_container {
+  padding: 72px 0 0;
+  border-top: 2px solid var(--black);
+}
+
+.title_area {
+  padding: 0 24px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cada linha da lista, separada por uma borda fininha */
+.item {
+  border-top: 1px solid #e2e1dc;
+  transition: background-color 0.2s;
+}
+
+.item:last-child {
+  border-bottom: 1px solid #e2e1dc;
+}
+
+/* O projeto aberto ganha o fundo cinza do Figma */
+.item.open {
+  background-color: var(--gray);
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 22px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  color: var(--black);
+}
+
+.header:hover .name {
+  text-decoration: underline;
+}
+
+.number {
+  font-family: var(--font_secondary);
+  font-weight: 300;
+  font-size: 1.5rem;
+}
+
+.name {
+  font-family: var(--font_primary);
+  font-weight: 900;
+  font-size: 1.4rem;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 24px 24px;
+}
+
+.description {
+  font-family: var(--font_secondary);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  max-width: 640px;
+}
+
+/* As "etiquetas" de tecnologia de cada projeto */
+.tags {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags li {
+  font-family: var(--font_secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1.5px solid var(--black);
+  padding: 2px 10px;
+}
+
+.view_button {
+  align-self: flex-start;
+  border: 2px solid var(--black);
+  background: var(--white_tree);
+  color: var(--black);
+  font-family: var(--font_primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  padding: 10px 24px;
+  white-space: nowrap;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.view_button:hover {
+  background: var(--black);
+  color: var(--white_one);
+}
+
+.disabled,
+.disabled:hover {
+  opacity: 0.5;
+  cursor: default;
+  background: var(--white_tree);
+  color: var(--black);
+}
+
+@media (min-width: 900px) {
+  .projects_container {
+    padding-top: 96px;
+  }
+
+  .title_area {
+    padding: 0 60px;
+  }
+
+  .header {
+    padding: 28px 60px;
+  }
+
+  .number {
+    font-size: 2rem;
+  }
+
+  .name {
+    font-size: 2rem;
+  }
+
+  /* No desktop: descrição à esquerda e botão à direita */
+  .body {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 60px 32px;
+  }
+}

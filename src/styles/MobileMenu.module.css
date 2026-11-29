@@ -1,5 +1,3 @@
-@import url(../styles/global.css);
-
 .close_icon {
   position: absolute;
   top: 20px;
@@ -8,15 +6,16 @@
   cursor: pointer;
 }
 
+/* Fundo cinza-escuro do Figma, escondido à direita até abrir */
 .menu_links_container {
-  background-color: var(--black);
+  background-color: #555555;
   display: flex;
   flex-direction: column;
   width: 100vw;
-  height: 100vh;
-  justify-content: flex-start;
-  padding-top: 50px;
+  height: 100dvh;
+  justify-content: center;
   align-items: center;
+  gap: 8px;
   position: fixed;
   top: 0;
   left: 0;
@@ -31,29 +30,36 @@
   opacity: 1;
 }
 
-a {
+/* Só os links DENTRO do menu (antes era "a" solto, que afetava o site todo) */
+.menu_links_container a {
   display: block;
-  font-family: var(--font_secondary);
-  list-style: none;
   text-decoration: none;
-  color: var(--white_tree);
-  margin: 20px 0;
-  transition: transform 0.2s ease, color 0.2s ease;
+  margin: 14px 0;
+  transition: transform 0.2s ease;
 }
 
-a:hover {
+.menu_links_container a:hover {
   transform: scale(1.05);
-  color: var(--white_one);
 }
 
 .link_content {
   display: inline-block;
-  border: var(--white_one) solid 3px;
-  padding: 10px 20px;
-  text-align: center;
-  font-weight: 400;
+  border: 3px solid var(--white_one);
+  padding: 10px 22px;
+  font-family: var(--font_primary);
+  font-weight: 500;
+  letter-spacing: 0.25em;
   color: var(--white_one);
-  font-size: 2.5rem;
+  font-size: 1.6rem;
+}
+
+.menu_links_container a.contact_link {
+  background: var(--black);
+  color: var(--white_one);
+  font-family: var(--font_secondary);
+  font-weight: 600;
+  padding: 10px 24px;
+  margin-top: 24px;
 }
 
 @media (min-width: 768px) {

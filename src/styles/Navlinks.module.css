@@ -1,36 +1,55 @@
-a {
-    text-decoration: none;
-    color: var(--black);
-    font-family: var(--font_secondary);
-    font-size: 1.5rem;
-    font-weight: lighter;
-    border-bottom: 2px solid transparent;
-    padding-bottom: 2px;
-    transition: text-shadow 0.1s ease-in-out, border-bottom-color 0.1s;
-    text-shadow: none;
-}
-
-a:hover {
-    color: var(--black);
-    text-shadow: 0 0 1px var(--black), 0 0 1px var(--black);
-    border-bottom-color: var(--black);
-}
-
+/*
+  IMPORTANTE: antes estava só "a { ... }".
+  O CSS Module só "protege" CLASSES (.algo). Um seletor de tag como "a"
+  vale para o SITE INTEIRO e brigava com o menu mobile.
+  Agora escrevemos ".links_container a" => só os links DENTRO deste componente.
+*/
 .links_container {
-    display: flex;
-    flex-direction: row;
-    gap: 40px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
 }
 
-.button_contato{
-    color:var(--white_one);
-    background: var(--black);
-    padding: 0.5px 15px;
-    border-radius: 10px;
-    font-weight:500
+.links_container a {
+  text-decoration: none;
+  color: var(--black);
+  font-family: var(--font_primary);
+  font-size: 1.3rem;
+  font-weight: 400;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 2px;
+  transition: border-bottom-color 0.15s, font-weight 0.15s;
 }
 
-.button_contato:hover{
-    color:var(--white_one);
-    background: var(--black);
+.links_container a:hover {
+  border-bottom-color: var(--black);
+}
+
+/* Link da seção que está na tela agora (negrito + sublinhado, igual ao Figma) */
+.links_container a.active {
+  font-weight: 700;
+  border-bottom-color: var(--black);
+}
+
+.links_container a.button_contato {
+  color: var(--white_one);
+  background: var(--black);
+  padding: 6px 14px;
+  font-family: var(--font_secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+}
+
+.links_container a.button_contato:hover {
+  opacity: 0.85;
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .links_container {
+    gap: 18px;
+  }
+  .links_container a {
+    font-size: 1.05rem;
+  }
 }

@@ -6,7 +6,10 @@ import Mobile_Menu from "./Mobile_Menu";
 
 const ChangeLanguage = () => {
   const { i18n } = useTranslation();
-  const activeLanguage = i18n.language;
+  // O navegador pode informar "pt-BR" ou "en-US".
+  // .slice(0, 2) pega só as 2 primeiras letras: "pt-BR" vira "pt".
+  // Assim a comparação com "pt" / "en" funciona.
+  const activeLanguage = (i18n.resolvedLanguage || i18n.language || "pt").slice(0, 2);
 
   const changeLanguage = (lng) => {
     i18n.changeLanguage(lng);

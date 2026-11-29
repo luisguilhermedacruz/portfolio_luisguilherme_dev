@@ -1,14 +1,18 @@
 :root {
   --font_primary: 'Rubik', sans-serif;
   --font_secondary: 'Chakra Petch', sans-serif;
-  --black: #121212;
+  --black: #212121;
   --white_one: #f5f5f5;
   --white_two: #f8f5f5;
   --white_tree: #faf9f6;
+  --gray: #d9d9d9;
+  --gray_text: #7a7a7a;
 }
 
 body {
   background-color: var(--white_tree);
+  color: var(--black);
+  font-family: var(--font_secondary);
   margin: 0;
   padding: 0;
   min-height: 100vh;

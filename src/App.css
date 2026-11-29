@@ -1,21 +1,25 @@
-@import url('./styles/global.css');
-
+/*
+  Antes: position: fixed + overflow: hidden.
+  Isso "congelava" a tela: só a Home aparecia e não dava pra rolar.
+  Agora o container cresce com o conteúdo e a página rola normalmente.
+*/
 .app_container {
-  position: fixed; /* cobre toda a tela */
-  top: 0;
-  left: 0;
-
-  width: 100vw;
-  height: 100dvh;
-
+  min-height: 100dvh;
   background-color: var(--white_tree);
   border: 12px solid var(--black);
-  box-sizing: border-box;
-
   display: flex;
   flex-direction: column;
-
-  overflow: hidden;
+  /*
+    overflow-x: clip => corta o que passar da largura da tela (ex.: o texto
+    fantasma gigante), então a página para de "balançar" pros lados no celular.
+    Por que "clip" e não "hidden"? O "hidden" quebraria a navbar grudada no
+    topo (position: sticky). O "clip" só corta, sem efeito colateral.
+  */
+  overflow-x: clip;
 }
 
-
+@media (max-width: 767px) {
+  .app_container {
+    border-width: 6px;
+  }
+}

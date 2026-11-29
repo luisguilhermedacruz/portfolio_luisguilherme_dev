@@ -1,0 +1,52 @@
+/*
+  ABOUT
+  Celular: só o texto (a foto some, como no Figma mobile).
+  Desktop: texto à esquerda e foto quadrada à direita.
+*/
+.about_container {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  padding: 72px 24px;
+  border-top: 2px solid var(--black);
+}
+
+.text_side {
+  flex: 1;
+  max-width: 720px;
+}
+
+.text_side p {
+  font-family: var(--font_secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.photo {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .about_container {
+    padding: 96px 60px;
+    justify-content: center;
+  }
+
+  .text_side p {
+    font-size: 1.05rem;
+  }
+
+  .photo {
+    display: block;
+    width: clamp(18rem, 28vw, 26rem);
+    aspect-ratio: 1 / 1; /* sempre quadrada */
+    object-fit: cover;
+    /* A foto já é quadrada, então "center" mostra ela inteira.
+       Se um dia trocar por uma foto em pé, ajuste aqui (ex.: center 40%). */
+    object-position: center;
+    border: 6px solid var(--black);
+    filter: grayscale(1);
+  }
+}

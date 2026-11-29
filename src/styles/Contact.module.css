@@ -1,0 +1,67 @@
+.contact_container {
+  padding: 72px 24px 24px;
+  border-top: 2px solid var(--black);
+}
+
+.text {
+  font-family: var(--font_secondary);
+  font-size: 1.15rem;
+  line-height: 1.5;
+  max-width: 560px;
+  margin-bottom: 32px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap; /* no celular, os botões quebram de linha */
+  gap: 16px;
+}
+
+/* Botão preto no mesmo estilo do "CONTATO ⇒" da navbar */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--black);
+  color: var(--white_one);
+  font-family: var(--font_primary);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  padding: 14px 26px;
+  border: 2px solid var(--black);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.button:hover {
+  background: var(--white_tree);
+  color: var(--black);
+}
+
+.footer {
+  margin-top: 72px;
+  font-family: var(--font_secondary);
+  font-size: 0.85rem;
+  color: var(--gray_text);
+  text-align: center;
+}
+
+@media (min-width: 900px) {
+  .contact_container {
+    padding: 96px 60px 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .contact_container {
+    text-align: center;
+  }
+  .text {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .buttons {
+    justify-content: center;
+  }
+}

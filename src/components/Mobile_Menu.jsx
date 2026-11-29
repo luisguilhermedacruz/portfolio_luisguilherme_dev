@@ -2,14 +2,14 @@ import style from "../styles/MobileMenu.module.css";
 import { useTranslation } from "react-i18next";
 import { FaTimesCircle } from "react-icons/fa";
 
+const SECTIONS = ["home", "about", "projects", "skills"];
+
 const Mobile_Menu = ({ isMenuOpen, toggleMenu }) => {
   const { t } = useTranslation();
 
   return (
     <div
-      className={`${style.menu_links_container} ${
-        isMenuOpen ? style.open : ""
-      }`}
+      className={`${style.menu_links_container} ${isMenuOpen ? style.open : ""}`}
     >
       <FaTimesCircle
         size={40}
@@ -17,24 +17,14 @@ const Mobile_Menu = ({ isMenuOpen, toggleMenu }) => {
         onClick={toggleMenu}
       />
 
-      <a href="#home" onClick={toggleMenu}>
-        <span className={style.link_content}>{t("nav.home")}</span>
-      </a>
+      {SECTIONS.map((id) => (
+        <a key={id} href={`#${id}`} onClick={toggleMenu}>
+          <span className={style.link_content}>{t(`nav.${id}`)}</span>
+        </a>
+      ))}
 
-      <a href="#about" onClick={toggleMenu}>
-        <span className={style.link_content}>{t("nav.about")}</span>
-      </a>
-
-      <a href="#projects" onClick={toggleMenu}>
-        <span className={style.link_content}>{t("nav.projects")}</span>
-      </a>
-
-      <a href="#skills" onClick={toggleMenu}>
-        <span className={style.link_content}>{t("nav.skills")}</span>
-      </a>
-
-      <a href="#contact" onClick={toggleMenu}>
-        <span className={style.link_content}>{t("nav.contact")}</span>
+      <a href="#contact" onClick={toggleMenu} className={style.contact_link}>
+        {t("nav.contact")}
       </a>
     </div>
   );
