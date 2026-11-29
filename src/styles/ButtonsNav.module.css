@@ -44,7 +44,8 @@
 }
 
 /* No desktop o ícone de menu some (lá os links ficam na navbar) */
-@media (min-width: 768px) {
+/* 1200px: com 5 links, a navbar completa só cabe em telas grandes */
+@media (min-width: 1200px) {
   .buttons_nav svg {
     display: none;
   }

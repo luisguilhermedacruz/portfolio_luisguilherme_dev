@@ -1,0 +1,103 @@
+.experience_container {
+  padding: 72px 24px;
+  border-top: 2px solid var(--black);
+}
+
+/* Celular: uma coluna. Desktop: experiência (mais larga) | formação */
+.columns {
+  display: grid;
+  gap: 40px;
+}
+
+.group_title {
+  font-family: var(--font_secondary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin: 8px 0 20px;
+}
+
+/*
+  A LINHA DO TEMPO
+  - A lista tem uma borda à esquerda => é a linha vertical.
+  - Cada item tem uma "bolinha" feita com ::before, colada nessa linha.
+*/
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 24px;
+  border-left: 2px solid var(--black);
+}
+
+.item {
+  position: relative; /* referência para a bolinha */
+  padding-bottom: 32px;
+}
+
+.item:last-child {
+  padding-bottom: 0;
+}
+
+.item::before {
+  content: "";
+  position: absolute;
+  left: -32px; /* puxa a bolinha para cima da linha */
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  background: var(--white_tree);
+  border: 2px solid var(--black);
+}
+
+/* A experiência atual (a primeira da lista) ganha a bolinha preenchida */
+.item:first-child::before {
+  background: var(--black);
+}
+
+.period {
+  font-family: var(--font_secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gray_text);
+}
+
+.role {
+  font-family: var(--font_primary);
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin: 4px 0 2px;
+}
+
+.company {
+  font-family: var(--font_secondary);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.description {
+  font-family: var(--font_secondary);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-top: 8px;
+  max-width: 620px;
+}
+
+.previous {
+  font-family: var(--font_secondary);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--gray_text);
+  margin-top: 6px;
+}
+
+@media (min-width: 900px) {
+  .experience_container {
+    padding: 96px 60px;
+  }
+
+  .columns {
+    grid-template-columns: 2fr 1fr; /* experiência ocupa 2/3, formação 1/3 */
+    gap: 64px;
+  }
+}

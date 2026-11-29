@@ -35,7 +35,8 @@
   display: none;
 }
 
-@media (min-width: 768px) {
+/* 1200px: com 5 links, a navbar completa só cabe em telas grandes */
+@media (min-width: 1200px) {
   .navbar_mobile {
     display: none;
   }
@@ -50,6 +51,7 @@
   }
 
   .navbar_texts {
+    white-space: nowrap; /* não deixa o nome quebrar em 2 linhas */
     display: flex;
     flex-direction: column;
     line-height: 1.1;

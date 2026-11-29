@@ -3,7 +3,7 @@ import style from "../styles/Navlinks.module.css";
 import useActiveSection from "../hooks/useActiveSection";
 
 // Lista fora do componente: assim ela não é recriada a cada render
-const SECTIONS = ["home", "about", "projects", "skills"];
+const SECTIONS = ["home", "about", "projects", "experience", "skills"];
 
 const Navlinks = () => {
   const { t } = useTranslation();

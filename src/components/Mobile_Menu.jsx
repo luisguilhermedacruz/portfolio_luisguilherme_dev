@@ -2,7 +2,7 @@ import style from "../styles/MobileMenu.module.css";
 import { useTranslation } from "react-i18next";
 import { FaTimesCircle } from "react-icons/fa";
 
-const SECTIONS = ["home", "about", "projects", "skills"];
+const SECTIONS = ["home", "about", "projects", "experience", "skills"];
 
 const Mobile_Menu = ({ isMenuOpen, toggleMenu }) => {
   const { t } = useTranslation();

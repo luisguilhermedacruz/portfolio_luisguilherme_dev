@@ -6,6 +6,7 @@
     "home": "INÍCIO",
     "about": "SOBRE",
     "projects": "PROJETOS",
+    "experience": "EXPERIÊNCIA",
     "skills": "HABILIDADES",
     "contact": "CONTATO ⇒"
   },
@@ -20,7 +21,7 @@
   "about": {
     "ghost": "SOBRE MIM",
     "title": "SOBRE MIM",
-    "p1": "Olá, sou Luis Guilherme da Cruz Matos, tenho 31 anos e moro em São Paulo/SP. Sou formado em Gestão de Recursos Humanos e estou no último semestre de Análise e Desenvolvimento de Sistemas na FAM.",
+    "p1": "Olá, sou Luis Guilherme da Cruz Matos, tenho 31 anos e moro em São Paulo/SP. Sou formado em Análise e Desenvolvimento de Sistemas pela FAM e também em Gestão de Recursos Humanos.",
     "p2": "Trabalho como motorista de aplicativo (Uber, 99 e InDriver) e foi aí que nasceu minha paixão por dados. Comecei a registrar cada turno, ganho e despesa para entender quanto eu realmente ganhava por hora. Essas planilhas viraram um banco de dados, as perguntas viraram consultas SQL e as respostas viraram dashboards.",
     "p3": "Hoje estudo SQL, Power BI e Python usando meus próprios dados, sempre com um objetivo: transformar números soltos em decisões melhores. Busco minha primeira oportunidade como Analista de Dados/BI e, no futuro, quero seguir para a Engenharia de Dados.",
     "p4": "Fora da tecnologia, sou apaixonado por videogames e viagens. Obrigado por visitar meu portfólio!",
@@ -33,19 +34,71 @@
     "soon": "EM BREVE",
     "items": [
       {
-        "name": "CASH DRIVER CONTROL",
-        "description": "Sistema pessoal de controle financeiro do meu trabalho como motorista de aplicativo. Os dados vêm de uma planilha e vão para um banco PostgreSQL no Supabase, com 4 tabelas ligadas por chaves estrangeiras (turnos, pausas, ganhos e despesas). A métrica principal é o ganho bruto por hora, comparado com a meta de R$ 1 por minuto.",
-        "tags": ["PostgreSQL", "Supabase", "Python", "Google Sheets"]
+        "name": "QUANTOFEZ",
+        "description": "Web app que mostra para motoristas de aplicativo quanto eles ganham por hora no Uber, 99 e InDriver, tudo num lugar só. Nasceu do meu controle pessoal de turnos, ganhos e despesas: os dados ficam num banco PostgreSQL no Supabase, com tabelas ligadas por chaves estrangeiras, e a métrica principal é o ganho bruto por hora. Já está no ar em quantofez.com.br.",
+        "tags": [
+          "React",
+          "Python",
+          "PostgreSQL",
+          "Supabase"
+        ]
       },
       {
         "name": "ANÁLISE SQL DE CORRIDAS",
         "description": "Análise exploratória dos meus registros de corridas desde 2024, feita só com SQL. Respondo perguntas como: qual plataforma paga melhor por hora, quais dias rendem mais e quanto das despesas pesa no resultado. Uso JOIN, CTE, GROUP BY, COALESCE e cálculo de duração com EXTRACT.",
-        "tags": ["SQL", "PostgreSQL", "pgAdmin"]
+        "tags": [
+          "SQL",
+          "PostgreSQL",
+          "pgAdmin"
+        ]
       },
       {
         "name": "DASHBOARD POWER BI",
-        "description": "Dashboard interativo com os indicadores do Cash Driver Control: ganho por hora, ganho por plataforma, evolução mensal e despesas. Em construção, junto com meus estudos para a certificação PL-300.",
-        "tags": ["Power BI", "DAX", "Modelagem de dados"]
+        "description": "Dashboard interativo com os indicadores do QuantoFez: ganho por hora, ganho por plataforma, evolução mensal e despesas. Em construção, junto com meus estudos para a certificação PL-300.",
+        "tags": [
+          "Power BI",
+          "DAX",
+          "Modelagem de dados"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "ghost": "EXPERIÊNCIA",
+    "title": "EXPERIÊNCIA",
+    "work_title": "Profissional",
+    "education_title": "Formação",
+    "items": [
+      {
+        "role": "Motorista de aplicativo",
+        "company": "Uber, 99 e InDriver",
+        "period": "Jan/2023 – Atual",
+        "description": "Organização de rotas, metas diárias e tomada de decisão com base em números. Registro cada turno, ganho e despesa, e esses dados são a base dos meus projetos de análise (QuantoFez)."
+      },
+      {
+        "role": "Analista de Recursos Humanos Generalista",
+        "company": "Agrobusiness Florestas e Pecuária",
+        "period": "Mai/2022 – Jan/2024",
+        "description": "Atuação com sistemas corporativos e ERP SGI Plus, processamento e validação de dados, aplicação de regras de negócio e suporte técnico a usuários."
+      },
+      {
+        "role": "Analista de Departamento Pessoal",
+        "company": "Carguero",
+        "period": "Set/2020 – Jan/2022",
+        "previous": "Antes: Assistente de Relacionamento (Nov/2019 – Ago/2020)",
+        "description": "Utilização de múltiplos sistemas integrados, gestão de acessos, dados de usuários e apoio a onboarding."
+      }
+    ],
+    "education": [
+      {
+        "course": "Análise e Desenvolvimento de Sistemas",
+        "school": "FAM – Centro Universitário das Américas",
+        "period": "2023 – 2026"
+      },
+      {
+        "course": "Gestão de Recursos Humanos",
+        "school": "Universidade Cruzeiro do Sul",
+        "period": "2020 – 2022"
       }
     ]
   },
