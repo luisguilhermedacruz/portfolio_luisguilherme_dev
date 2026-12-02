@@ -44,6 +44,16 @@
         ]
       },
       {
+        "name": "PEOPLE ANALYTICS: TURNOVER",
+        "description": "Como Analista de RH, eu acompanhava o turnover e conduzia entrevistas de desligamento para entender por que as pessoas saíam da empresa. Neste projeto, transformo esse processo em uma análise de dados completa: taxa de turnover por área e tempo de casa, fatores ligados aos pedidos de demissão e um dashboard para o RH acompanhar os indicadores. Uso a base pública IBM HR Analytics (dados fictícios criados para estudo), já que dados reais de funcionários são protegidos pela LGPD. Em construção.",
+        "tags": [
+          "SQL",
+          "PostgreSQL",
+          "Power BI",
+          "People Analytics"
+        ]
+      },
+      {
         "name": "ANÁLISE SQL DE CORRIDAS",
         "description": "Análise exploratória dos meus registros de corridas desde 2024, feita só com SQL. Respondo perguntas como: qual plataforma paga melhor por hora, quais dias rendem mais e quanto das despesas pesa no resultado. Uso JOIN, CTE, GROUP BY, COALESCE e cálculo de duração com EXTRACT.",
         "tags": [

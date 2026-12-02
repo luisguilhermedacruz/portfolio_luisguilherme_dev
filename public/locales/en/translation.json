@@ -44,6 +44,16 @@
         ]
       },
       {
+        "name": "PEOPLE ANALYTICS: TURNOVER",
+        "description": "As an HR Analyst, I tracked turnover and ran exit interviews to understand why people left the company. In this project, I turn that process into a full data analysis: turnover rate by department and tenure, factors linked to resignations and a dashboard for HR to track the KPIs. I use the public IBM HR Analytics dataset (fictional data created for study), since real employee data is protected by Brazil's data privacy law (LGPD). In progress.",
+        "tags": [
+          "SQL",
+          "PostgreSQL",
+          "Power BI",
+          "People Analytics"
+        ]
+      },
+      {
         "name": "SQL RIDE ANALYSIS",
         "description": "Exploratory analysis of my ride records since 2024, done entirely in SQL. It answers questions like: which platform pays best per hour, which days earn the most and how much expenses weigh on the result. Uses JOIN, CTE, GROUP BY, COALESCE and duration math with EXTRACT.",
         "tags": [

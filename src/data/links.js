@@ -20,6 +20,7 @@ export const CONTACT = {
 */
 export const PROJECT_LINKS = [
   "https://quantofez.com.br", // 01 QuantoFez
-  "", // 02 Análise SQL           -> ex.: link do repositório com as queries
-  "", // 03 Dashboard Power BI    -> ex.: link público do relatório
+  "", // 02 People Analytics: Turnover -> link do repositório quando ficar pronto
+  "", // 03 Análise SQL           -> ex.: link do repositório com as queries
+  "", // 04 Dashboard Power BI    -> ex.: link público do relatório
 ];
